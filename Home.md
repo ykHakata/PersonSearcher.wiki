@@ -2,7 +2,7 @@ Welcome to the PersonSearcher wiki!
 
 # PersonSearcher 各種資料
 
-## SETTING
+## [SETTING](SETTING)
     環境設定資料
 
 ## HTML
