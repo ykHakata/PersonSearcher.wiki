@@ -11,5 +11,5 @@ Welcome to the PersonSearcher wiki!
 ## CSS
     css記述資料
 
-## COMMAND
+## [COMMAND](COMMAND)
     各種コマンド
