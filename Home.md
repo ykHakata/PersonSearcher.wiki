@@ -8,7 +8,7 @@ Welcome to the PersonSearcher wiki!
 ## [HTML](HTML)
     html記述資料
 
-## CSS
+## [CSS](CSS)
     css記述資料
 
 ## [COMMAND](COMMAND)
