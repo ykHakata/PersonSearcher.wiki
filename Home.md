@@ -13,3 +13,6 @@ Welcome to the PersonSearcher wiki!
 
 ## [COMMAND](COMMAND)
     各種コマンド
+
+## [TEXTEDITTA](TEXTEDITTA)
+    SublimeText3
