@@ -52,3 +52,210 @@
     次のファイル　　　　　　　　⇧⌘] or ⌥⌘→
     前のファイル　　　　　　　　⇧⌘[ or ⌥⌘←
     選択範囲を画面中央に　　　　⌘L
+
+## インストール(SublimeText3)
+
+    http://www.sublimetext.com/3
+
+## 設定の手順
+
+### 公式ドキュメント
+
+    http://www.sublimetext.com/docs/3/
+    http://docs.sublimetext.info/en/latest/index.html
+
+### コマンドラインからの起動設定
+
+    sudo ln -s "/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl" /usr/bin/subl
+
+    which subl
+    /usr/bin/subl
+
+    参考
+    http://www.sublimetext.com/docs/3/osx_command_line.html
+
+### 各種ファイルの場所
+
+    ~/Library/Application Support/Sublime Text 3
+
+### パッケージコントロール
+
+    https://packagecontrol.io
+
+    パッケージコントロールをインストール
+
+    https://packagecontrol.io/installation
+
+    View > Show Console (control + shift + @)
+
+    Consoleをオープン
+
+    installationページのSUBLIME TEXT 3 タブのスクリプトを貼り付け実行(enter)
+
+    sublime text3を終了、再度立ち上げ
+
+### パッケージのインストール
+
+    パッケージ japanize をインストールしてみる
+
+    参考
+    https://packagecontrol.io/packages/Japanize
+    http://gadget-drawer.net/2013/12/mac-sublime-text-3-japanese/
+
+    上部メニューバーより
+    Tools > Command Palette (shift + command + P)
+    入力フォームに install と入力
+    Packege Control: Install Package をクリック
+    japanize と入力
+    Japanize をクリック
+
+    一部のメニューが日本語、残り全てを日本語化
+
+    ターミナルにて下記入力
+
+    mkdir ~/Library/Application\ Support/Sublime\ Text\ 3/Packages/Default
+
+    cd ~/Library/Application\ Support/Sublime\ Text\ 3/Packages/Japanize/
+
+    cp *.jp ../Default/
+
+    cp Main.sublime-menu ../User/
+
+    mv Main.sublime-menu.jp Main.sublime-menu
+
+### おすすめのパッケージ
+
+Markdown関連
+
+    Omni​Markup​Previewer
+    https://packagecontrol.io/packages/OmniMarkupPreviewer
+
+    Monokai Extended
+    https://packagecontrol.io/packages/Monokai%20Extended
+
+    Markdown Extended
+    https://packagecontrol.io/packages/Markdown%20Extended
+
+    設定の参考
+    http://webmem.hatenablog.com/entry/sublime-text-markdown
+
+Perl関連
+
+    Modern​Perl
+    https://packagecontrol.io/packages/ModernPerl
+
+    Mojolicious
+    https://packagecontrol.io/packages/Mojolicious
+
+    Perl​Tidy
+    https://packagecontrol.io/packages/PerlTidy
+
+    PerlTidyを有効にするには cpanm でモジュールインストール
+
+    ターミナルで
+
+    cpanm Perl::Tidy
+
+    which perltidy
+    /Users/yk/.plenv/shims/perltidy
+
+    設定ファイルに下記を追記
+
+    例:
+    "perltidy_cmd": ["/Users/yk/.plenv/shims/perltidy"],
+
+    PerlTidyを実行するには行を選択して
+    Control+Shift+t
+
+### 設定ファイルを変更
+
+    設定ファイルを開く
+
+    基本設定 > 基本設定 - ユーザー
+    もしくは
+    subl ~/Library/Application\ Support/Sublime\ Text\ 3/Packages/User/Preferences.sublime-settings
+
+    設定例
+
+    表示
+    "draw_white_space": "all",           // 空白、タブ文字を表示
+    "highlight_modified_tabs": true,     // 未保存のタブタイトルを強調
+    "highlight_line": true,              // 選択行を強調
+    "show_encoding": true,               // 右下のステータスにエンコーディング表示
+    "scroll_past_end": true,             // 最終行のスクロールを可能
+    "word_wrap": false,                  // 行の自動折り返しをしない
+    "rulers": [78],                      // ルーラー表示(78文字)
+
+    編集
+    "ensure_newline_at_eof_on_save": true,       // 保存時に自動的に行末に改行
+    "translate_tabs_to_spaces": true,            // TABキー入力をスペース入力に
+    "trim_trailing_white_space_on_save": true,   // 行末の空白を削除
+
+    文字(Rictyは別途インストール)
+    "font_face": "Ricty",    // 文字の種類(全角スペース表示)
+    "font_size": 14,         // 文字の大きさ
+
+
+    記入例
+    {
+        "color_scheme": "Packages/Monokai Extended/Monokai Extended.tmTheme",
+        "draw_white_space": "all",
+        "ensure_newline_at_eof_on_save": true,
+        "font_face": "Ricty",
+        "font_size": 14,
+        "highlight_line": true,
+        "highlight_modified_tabs": true,
+        "ignored_packages":
+        [
+            "Vintage"
+        ],
+        "perltidy_cmd":
+        [
+            "/Users/yk/.plenv/shims/perltidy"
+        ],
+        "rulers":
+        [
+            78
+        ],
+        "scroll_past_end": true,
+        "show_encoding": true,
+        "translate_tabs_to_spaces": true,
+        "trim_trailing_white_space_on_save": true,
+        "word_wrap": false
+    }
+
+### フォントの導入
+
+    下記参照(事前にhomebrewのインストールが必要)
+    http://blog.sotm.jp/2014/01/10/Installing-SublimeText3-iTerm2-Ricty-on-MacOSX-109/
+
+homebrewインストール
+
+    公式サイト
+    http://brew.sh/index_ja.html
+
+    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+    which brew
+    /usr/local/bin/brew
+
+    brew コマンドが効かない場合はパスが正しく設定されていない場合がある
+
+    パスの確認方法
+
+    env
+    (各環境変数がみれる)
+
+    echo $PATH
+    (環境変数 PATH)
+
+    cat /etc/paths
+    (PATH の中身を設定している場所)
+
+    どれにもない場合は下記に追記
+
+    ~/.bash_profile
+
+    PATH="/usr/local/bin:"$PATH
+    export PATH
+
