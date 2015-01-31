@@ -313,6 +313,8 @@ PROJECTNAME を任意のプロジェクト名に変更すること
 
 ファイルをコマンドライン subl でオープンしてみる
 
+    subl PROJECTNAME.sublime-project
+
 記入例
 
     {
@@ -324,5 +326,3 @@ PROJECTNAME を任意のプロジェクト名に変更すること
             }
         ]
     }
-
-    subl PROJECTNAME.sublime-project
