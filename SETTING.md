@@ -2,7 +2,7 @@
 
 ## 作業PC
 
-UNIXベースのPCできればMacOSXを使用すること
+MacOSX もしくは Linux などの UNIXベースのPC
 
 ターミナルを立ち上げ下記を確認
 
@@ -20,21 +20,14 @@ UNIXベースのPCできればMacOSXを使用すること
 
 MacOSでの環境構築は下記を参照
 
-    open -a Safari http://qiita.com/b4b4r07/items/6efebc2f3d1cbbd393fc
-    open -a Safari http://brew.sh/index_ja.html
+    http://qiita.com/b4b4r07/items/6efebc2f3d1cbbd393fc
+    http://brew.sh/index_ja.html
 
 ## テキストエディタ
 
 SublimeText3 を使用する
 
-SublimeText3は下記を参照
-
-    open -a Safari http://www.sublimetext.com/3
-    open -a Safari http://gadget-drawer.net/2013/12/mac-sublime-text-3-japanese/
-
-フォントなどの設定は下記を参照
-
-    open -a Safari http://blog.sotm.jp/2014/01/10/Installing-SublimeText3-iTerm2-Ricty-on-MacOSX-109/
+SublimeText3 のセットアップは [EDITOR](EDITOR) ページ参照
 
 ## 案件の名前
 
@@ -55,35 +48,11 @@ PersonSearcher
 
 Dropboxに関する情報は下記参照
 
-    open -a Safari https://www.dropbox.com/
+    https://www.dropbox.com/
 
 SublimeText3 でプロジェクトに設定しておく
 
-    cd ~/Dropbox
-
-    pwd
-    /Users/yk/Dropbox
-
-    touch PersonSearcher.sublime-project
-    cat > PersonSearcher.sublime-project
-    {
-        "folders":
-        [
-            {
-                "follow_symlinks": true,
-                "path": "/Users/yk/Dropbox/PersonSearcher"
-            }
-        ]
-    }
-
-「contorol + d」 でcatを終了
-
-    open PersonSearcher.sublime-project
-
-プロジェクトなどの設定は下記を参照
-
-    open -a Safari http://www.buildinsider.net/small/sublimetext/02
-    open -a Safari https://www.sublimetext.com/docs/3/projects.html
+プロジェクト設定のセットアップは [EDITOR](EDITOR) ページ参照
 
 ## github
 
@@ -91,7 +60,7 @@ githubアカウント取得
 
 githubに関する情報は下記参照
 
-    open -a Safari https://help.github.com
+    https://help.github.com
 
 新規リポジトリ作成
 
@@ -108,7 +77,7 @@ README.mdも作成
 
 SourcTreeに関する情報は下記参照
 
-    open -a Safari https://www.atlassian.com/ja/software/sourcetree/overview
+    https://www.atlassian.com/ja/software/sourcetree/overview
 
 ## 作業環境
 
@@ -121,9 +90,9 @@ plenv
 
 plenvに関する情報は下記参照
 
-    open -a Safari http://www.omakase.org/perl/plenv.html
-    open -a Safari http://blog.papix.net/entry/2013/06/04/081554
-    open -a Safari http://perldoc.jp/docs/articles/github.com/tokuhirom/plenv/blob/master/README.md
+    http://www.omakase.org/perl/plenv.html
+    http://blog.papix.net/entry/2013/06/04/081554
+    http://perldoc.jp/docs/articles/github.com/tokuhirom/plenv/blob/master/README.md
 
 cpanm
 
@@ -144,7 +113,7 @@ carton
 
 cartonについては下記参照
 
-    open -a Safari https://metacpan.org/pod/Carton
+    https://metacpan.org/pod/Carton
 
 ## 作業ディレクトリ内を構築
 

@@ -293,3 +293,36 @@ brew コマンドが効かない場合はパスが正しく設定されていな
 
     PATH="/usr/local/bin:"$PATH
     export PATH
+
+プロジェクトの設定方
+
+参考
+
+    http://www.buildinsider.net/small/sublimetext/02
+    https://www.sublimetext.com/docs/3/projects.html
+
+例えば Dropbox ディレクトリにプロジェクトファイルを作成する場合
+PROJECTNAME を任意のプロジェクト名に変更すること
+
+    cd ~/Dropbox
+
+    pwd
+    /Users/USERNAME/Dropbox
+
+    touch PROJECTNAME.sublime-project
+
+ファイルをコマンドライン subl でオープンしてみる
+
+記入例
+
+    {
+        "folders":
+        [
+            {
+                "follow_symlinks": true,
+                "path": "/Users/USERNAME/Dropbox/PROJECTNAME"
+            }
+        ]
+    }
+
+    subl PROJECTNAME.sublime-project
