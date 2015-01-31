@@ -87,6 +87,12 @@ USERNAME のところは自身のホームディレクトリのユーザー名�
     which subl
     /Users/USERNAME/bin/subl
 
+コマンドがつかえるようにパスを通す
+
+    echo 'export PATH="$HOME/bin:$PATH"' >> ~/.bash_profile
+
+.bash_profile については [SHELL](SHELL) ページ参照
+
 各種ファイルの場所
 
     ~/Library/Application Support/Sublime Text 3
