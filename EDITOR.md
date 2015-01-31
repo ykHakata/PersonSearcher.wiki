@@ -294,7 +294,7 @@ brew コマンドが効かない場合はパスが正しく設定されていな
     PATH="/usr/local/bin:"$PATH
     export PATH
 
-プロジェクトの設定方
+プロジェクトの設定方法
 
 参考
 
