@@ -14,5 +14,5 @@ Welcome to the PersonSearcher wiki!
 ## [COMMAND](COMMAND)
     各種コマンド
 
-## [TEXTEDITTA](TEXTEDITTA)
+## [EDITOR](EDITOR)
     SublimeText3

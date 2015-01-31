@@ -1,4 +1,4 @@
-# TEXTEDITTA - SublimeText3
+# EDITOR - SublimeText3
 
 ## ショートカットキー
 
