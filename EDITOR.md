@@ -59,7 +59,7 @@
 
 ## SublimeText3 インストールから設定
 
-インストール
+### 本体のインストール
 
     http://www.sublimetext.com/3
 
@@ -68,7 +68,7 @@
     http://www.sublimetext.com/docs/3/
     http://docs.sublimetext.info/en/latest/index.html
 
-コマンドラインからの起動設定
+### コマンドラインからの起動設定
 
 参考
 
@@ -80,9 +80,9 @@ USERNAME のところは自身のホームディレクトリのユーザー名�
 
     mkdir ~/bin
 
-シンボリックリンクを作成
+シンボリックリンク作成
 
-    sudo ln -s "/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl" ~/bin/subl
+    ln -s "/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl" ~/bin/subl
 
     which subl
     /Users/USERNAME/bin/subl
@@ -97,13 +97,13 @@ USERNAME のところは自身のホームディレクトリのユーザー名�
 
     ~/Library/Application Support/Sublime Text 3
 
-パッケージコントロール
+### パッケージコントロールの設定
+
+参考
 
     https://packagecontrol.io
 
 パッケージコントロールをインストール
-
-インストール方法
 
     https://packagecontrol.io/installation
 
@@ -117,7 +117,7 @@ SublimeText 操作
 
     sublime text3を終了、再度立ち上げ
 
-パッケージのインストール
+### パッケージのインストール
 
 japanize (メニューバーの日本語化)
 
@@ -203,9 +203,15 @@ PerlTidyを実行するには行を選択して
 
 設定ファイルを開く
 
+上部メニューバー
+
     基本設定 > 基本設定 - ユーザー
 
 もしくは
+
+    Sublime Text > Preference > 基本設定 - ユーザー
+
+もしくはコマンドライン
 
     subl ~/Library/Application\ Support/Sublime\ Text\ 3/Packages/User/Preferences.sublime-settings
 
@@ -227,19 +233,12 @@ PerlTidyを実行するには行を選択して
     "translate_tabs_to_spaces": true,            // TABキー入力をスペース入力に
     "trim_trailing_white_space_on_save": true,   // 行末の空白を削除
 
-文字(Rictyは別途インストール)
-
-    "font_face": "Ricty",    // 文字の種類(全角スペース表示)
-    "font_size": 14,         // 文字の大きさ
-
 記入例
 
     {
         "color_scheme": "Packages/Monokai Extended/Monokai Extended.tmTheme",
         "draw_white_space": "all",
         "ensure_newline_at_eof_on_save": true,
-        "font_face": "Ricty",
-        "font_size": 14,
         "highlight_line": true,
         "highlight_modified_tabs": true,
         "ignored_packages":
@@ -260,45 +259,6 @@ PerlTidyを実行するには行を選択して
         "trim_trailing_white_space_on_save": true,
         "word_wrap": false
     }
-
-フォントの導入
-
-下記参照(事前にhomebrewのインストールが必要)
-
-    http://blog.sotm.jp/2014/01/10/Installing-SublimeText3-iTerm2-Ricty-on-MacOSX-109/
-
-homebrew
-
-公式サイト
-
-    http://brew.sh/index_ja.html
-
-インストール
-
-    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-
-    which brew
-    /usr/local/bin/brew
-
-brew コマンドが効かない場合はパスが正しく設定されていない場合がある
-
-パスの確認方法
-
-    env
-    (各環境変数がみれる)
-
-    echo $PATH
-    (環境変数 PATH)
-
-    cat /etc/paths
-    (PATH の中身を設定している場所)
-
-どれにもない場合は下記に追記
-
-    ~/.bash_profile
-
-    PATH="/usr/local/bin:"$PATH
-    export PATH
 
 プロジェクトの設定方法
 
