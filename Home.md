@@ -16,3 +16,6 @@ Welcome to the PersonSearcher wiki!
 
 ## [EDITOR](EDITOR)
     SublimeText3
+
+## [GIT](GIT)
+    git

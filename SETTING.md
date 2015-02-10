@@ -18,6 +18,8 @@ MacOSX もしくは Linux などの UNIXベースのPC
     git --version
     git version 1.9.1
 
+git のセットアップは [GIT](GIT) ページ参照
+
 MacOSでの環境構築は下記を参照
 
     http://qiita.com/b4b4r07/items/6efebc2f3d1cbbd393fc
