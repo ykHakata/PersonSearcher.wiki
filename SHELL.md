@@ -41,8 +41,7 @@
     export HISTCONTROL=ignorespace:erasedups
 
     # perl バーション管理 plenv (perlbrew は使用しない)
-    export PLENV_ROOT=$HOME/.plenv
-    export PATH=$PLENV_ROOT/bin:$PATH
+    export PATH="$HOME/.plenv/bin:$PATH"
     eval "$(plenv init -)"
 
     # 汎用的な実行ファイルを置く場所
