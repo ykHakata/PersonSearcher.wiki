@@ -84,12 +84,14 @@ USERNAME のところは自身のホームディレクトリのユーザー名�
 
     ln -s "/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl" ~/bin/subl
 
-    which subl
-    /Users/USERNAME/bin/subl
-
 コマンドがつかえるようにパスを通す
 
     echo 'export PATH="$HOME/bin:$PATH"' >> ~/.bash_profile
+
+パスが通った事の確認
+
+    which subl
+    /Users/USERNAME/bin/subl
 
 .bash_profile については [SHELL](SHELL) ページ参照
 
