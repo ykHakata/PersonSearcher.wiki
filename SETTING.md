@@ -25,6 +25,8 @@ MacOSでの環境構築は下記を参照
     http://qiita.com/b4b4r07/items/6efebc2f3d1cbbd393fc
     http://brew.sh/index_ja.html
 
+OS のセットアップは [SYSTEM](SYSTEM) ページ参照
+
 ## テキストエディタ
 
 SublimeText3 を使用する
