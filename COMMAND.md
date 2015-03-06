@@ -7,3 +7,11 @@
 ## テストコードを実行するコマンド
 
     carton exec -- script/person_searcher test -v
+
+## モジュールをインストールする(新規)
+
+    carton install
+
+## モジュールをインストールする(インストール履歴 cpanfile.snapshot から復元)
+
+    carton install --deployment
