@@ -52,15 +52,15 @@ ssh的にはidentityとは秘密鍵、公開鍵を指す
 
     ssh-keygen -t rsa
     Generating public/private rsa key pair.
-    Enter file in which to save the key (/Users/yk/.ssh/id_rsa): 
+    Enter file in which to save the key (/Users/yk/.ssh/id_rsa):
 
 ユーザーディレクトリ直下 ~/.ssh/id_rsa 秘密鍵が作成、ここで Enter キー押す
 
-    Enter passphrase (empty for no passphrase): 
+    Enter passphrase (empty for no passphrase):
 
 鍵の利用するときのパスフレーズ登録、今回は登録しないのでそのまま Enter キー
 
-    Enter same passphrase again: 
+    Enter same passphrase again:
 
 もう一度同じことを聞いてくるのでここでもそのまま Enter キー
 
@@ -80,7 +80,7 @@ ssh的にはidentityとは秘密鍵、公開鍵を指す
 
 公開鍵を github に登録
 
-    cat ~/.ssh/id_rsa.pub 
+    cat ~/.ssh/id_rsa.pub
     ssh-rsa AAA  ...... .local
 
 github サイト側
@@ -100,20 +100,22 @@ github サイト側
 
     subl ~/.ssh/config
 
-    Host github
+    Host github.com
       User git
       Hostname github.com
       IdentityFile ~/.ssh/id_rsa
 
     解説--
-    Host (セクション名、今回はgithubを利用なので、github )
+    Host (セクション名、今回はgithubを利用なので、github.com )
     User (接続先のユーザー名、今回は git)
     Hostname (接続先のホスト名、今回は github.com)
     IdentityFile (参照する秘密鍵)
 
+Host は任意の言葉で良いが、git clone 時に面倒な事になるので github.com にする
+
 github との ssh 接続テスト
 
-    ssh github
+    ssh github.com
     PTY allocation request failed on channel 0
     Hi ykHakata! You've successfully authenticated, but GitHub does not provide shell access.
     Connection to github.com closed.
@@ -122,6 +124,5 @@ github との ssh 接続テスト
 
 今回は鍵の名前を変更せず id_rsa なので、config ファイルがなくとも下記の用にすれば接続は可能
 
-    ssh github
     ssh -T git@github.com
     Hi ykHakata! You've successfully authenticated, but GitHub does not provide shell access.
