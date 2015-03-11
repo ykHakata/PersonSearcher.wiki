@@ -66,6 +66,10 @@ githubに関する情報は下記参照
 
     https://help.github.com
 
+github 設定の際に ssh の設定も行う
+
+ssh のセットアップは [SSH](SSH) ページ参照
+
 新規リポジトリ作成
 
 リポジトリ名: PersonSearcher
