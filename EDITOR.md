@@ -82,7 +82,7 @@ USERNAME のところは自身のホームディレクトリのユーザー名�
 
 シンボリックリンク作成
 
-    ln -s "/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl" ~/bin/subl
+    ln -s /Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl ~/bin/subl
 
 コマンドがつかえるようにパスを通す
 
@@ -147,6 +147,8 @@ SublimeText 操作
     cp *.jp ../Default/
 
     cp Main.sublime-menu ../User/
+
+    cd ../Default/
 
     mv Main.sublime-menu.jp Main.sublime-menu
 
@@ -269,19 +271,17 @@ PerlTidyを実行するには行を選択して
     http://www.buildinsider.net/small/sublimetext/02
     https://www.sublimetext.com/docs/3/projects.html
 
-例えば Dropbox ディレクトリにプロジェクトファイルを作成する場合
-PROJECTNAME を任意のプロジェクト名に変更すること
+例えば sandbox ディレクトリにプロジェクトファイルを作成し
 
-    cd ~/Dropbox
+プロジェクト名を sandbox とする場合
 
-    pwd
-    /Users/USERNAME/Dropbox
+    cd ~/sandbox
 
-    touch PROJECTNAME.sublime-project
+    touch sandbox.sublime-project
 
 ファイルをコマンドライン subl でオープンしてみる
 
-    subl PROJECTNAME.sublime-project
+    subl sandbox.sublime-project
 
 記入例
 
@@ -290,7 +290,7 @@ PROJECTNAME を任意のプロジェクト名に変更すること
         [
             {
                 "follow_symlinks": true,
-                "path": "/Users/USERNAME/Dropbox/PROJECTNAME"
+                "path": "."
             }
         ]
     }
