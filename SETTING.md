@@ -89,39 +89,9 @@ SourcTreeに関する情報は下記参照
 
 ## 作業環境
 
-ターミナルを立ち上げ下記を確認
+作業用の Perl をインストール
 
-plenv
-
-    plenv --version
-    plenv 2.1.1-9-g26dbef7
-
-plenvに関する情報は下記参照
-
-    http://www.omakase.org/perl/plenv.html
-    http://blog.papix.net/entry/2013/06/04/081554
-    http://perldoc.jp/docs/articles/github.com/tokuhirom/plenv/blob/master/README.md
-
-cpanm
-
-    cpanm -V
-    cpanm (App::cpanminus) version 1.7004 (/Users/yk/.plenv/versions/5.20.0/bin/cpanm)
-    perl version 5.020000 (/Users/yk/.plenv/versions/5.20.0/bin/perl5.20.0)
-    ....
-
-Perlバージョン設定終了
-
-    plenv versions
-    * 5.20.0 (set by /Users/yk/.plenv/version)
-
-carton
-
-    carton -v
-    carton v1.0.12
-
-cartonについては下記参照
-
-    https://metacpan.org/pod/Carton
+Perl のセットアップは [PERL](PERL) ページ参照
 
 ## 作業ディレクトリ内を構築
 
@@ -131,9 +101,9 @@ cartonについては下記参照
 
 plenvを使いディレクトリで使用するPerlバージョンを指定
 
-    plenv local 5.20.0
+    plenv local 5.20.2
     cat .perl-version
-    5.20.0
+    5.20.2
 
 cartonを使用してWEBフレームワークMojoliciousをインストール
 
