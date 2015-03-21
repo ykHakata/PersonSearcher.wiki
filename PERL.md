@@ -76,7 +76,7 @@ cpanm をインストール
 
 Carton インストール cpan モジュールを管理
 
-    cpnam Carton
+    cpanm Carton
 
 参考
 
