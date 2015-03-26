@@ -45,10 +45,6 @@ OS のセットアップは [SYSTEM](SYSTEM) ページ参照
 
     mkdir ~/bin
 
-SublimeText3 でプロジェクトに設定しておく
-
-プロジェクト設定のセットアップは [EDITOR](EDITOR) ページ参照
-
 すでに Dropbox を活用している人は sandbox のかわりに利用する方法もあり
 
 Dropboxに関する情報は下記参照

@@ -76,8 +76,7 @@ Homebrew でインストールしている場合
 
 .bash_profile にパスを通しておく
 
-    # git のテキスト補完を有効
-    source ~/.git-completion.bash
+    echo 'source ~/.git-completion.bash' >> ~/.bash_profile
 
 ファイルの場所がはっきりわからない場合は検索
 
