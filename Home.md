@@ -19,3 +19,12 @@ Welcome to the PersonSearcher wiki!
 
 ## [GIT](GIT)
     git
+
+## [SSH](SSH)
+    OpenSSH
+
+## [PERL](PERL)
+    開発環境での Perl の設定
+
+## [SHELL](SHELL)
+    bash

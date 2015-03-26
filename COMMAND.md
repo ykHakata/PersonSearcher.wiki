@@ -2,7 +2,7 @@
 
 ## WEBフレームワークを起動するコマンド
 
-    MOJO_MODE=development carton exec -- morbo script/person_searcher
+    carton exec -- morbo script/person_searcher
 
 ## テストコードを実行するコマンド
 
