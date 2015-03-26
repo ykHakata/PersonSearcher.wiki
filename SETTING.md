@@ -27,6 +27,34 @@ MacOSでの環境構築は下記を参照
 
 OS のセットアップは [SYSTEM](SYSTEM) ページ参照
 
+## 作業場所
+
+作業場所を確定する
+
+作業をするためのディレクトリ
+
+    ~/sandbox
+
+ユーザーで利用するコマンドの実行ファイルをおくディレクトリ
+
+    ~/bin
+
+存在しない場合は作成
+
+    mkdir ~/sandbox
+
+    mkdir ~/bin
+
+SublimeText3 でプロジェクトに設定しておく
+
+プロジェクト設定のセットアップは [EDITOR](EDITOR) ページ参照
+
+すでに Dropbox を活用している人は sandbox のかわりに利用する方法もあり
+
+Dropboxに関する情報は下記参照
+
+    https://www.dropbox.com/
+
 ## テキストエディタ
 
 SublimeText3 を使用する
@@ -41,22 +69,6 @@ SublimeText3 のセットアップは [EDITOR](EDITOR) ページ参照
 人名検索をおこなうWEBアプリケーションなので案件名は
 
 PersonSearcher
-
-## 作業場所
-
-作業場所を確定する
-
-    ~/Dropbox/PersonSearcher
-
-作業場所はDropboxを活用するのが良い
-
-Dropboxに関する情報は下記参照
-
-    https://www.dropbox.com/
-
-SublimeText3 でプロジェクトに設定しておく
-
-プロジェクト設定のセットアップは [EDITOR](EDITOR) ページ参照
 
 ## github
 
@@ -78,12 +90,14 @@ README.mdも作成
 
 リポジトリをクローン
 
-    cd ~/Dropbox
+    cd ~/sandbox
     git clone git@github.com:ykHakata/PersonSearcher.git
 
-状況を見やすくするためSourcTree活用、MacOSはAppStoreからダウンロードする事
+状況を見やすくするため SourceTree 活用
 
-SourcTreeに関する情報は下記参照
+SourceTree のインストールは [SYSTEM](SYSTEM) ページ参照
+
+SourceTree に 関する情報は下記参照
 
     https://www.atlassian.com/ja/software/sourcetree/overview
 
@@ -93,11 +107,15 @@ SourcTreeに関する情報は下記参照
 
 Perl のセットアップは [PERL](PERL) ページ参照
 
+bash シェルの設定を確認
+
+bash のセットアップは [SHELL](SHELL) ページ参照
+
 ## 作業ディレクトリ内を構築
 
 作業ディレクトリに移動
 
-    cd ~/Dropbox/PersonSearcher
+    cd ~/sandbox/PersonSearcher
 
 plenvを使いディレクトリで使用するPerlバージョンを指定
 
@@ -109,10 +127,15 @@ cartonを使用してWEBフレームワークMojoliciousをインストール
 
     touch cpanfile
 
-    cat > cpanfile
-    requires 'Mojolicious', '== 5.59';
+cpanfile にインストールしたい Mojolicious を記述
 
-「contorol + d」 でcatを終了
+    subl cpanfile
+
+記述例
+
+    requires 'Mojolicious', '== 6.05';
+
+インストール実行
 
     carton install
 
@@ -143,6 +166,10 @@ PersonSearcher内のファイル一式を移動
 
     rmdir person_searcher
 
+メモを取るためのファイルを作成
+
+    touch draft.md
+
 gitで履歴をとらないファイルを設定
 
 隠しファイルの .gitignore に設定するディレクトリ名、ファイル名を指定
@@ -156,3 +183,7 @@ gitで履歴をとらないファイルを設定
 ログファイル一式
 
     echo log/ >> .gitignore
+
+下書きのファイル draft.md
+
+    echo draft.md >> .gitignore

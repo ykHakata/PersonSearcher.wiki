@@ -188,14 +188,9 @@ Perl​Tidy
 
 PerlTidyを有効にするには cpanm でモジュールインストール
 
-ターミナルで
+インストール方法は [PERL](PERL) ページ参照
 
-    cpanm Perl::Tidy
-
-    which perltidy
-    /Users/USERNAME/.plenv/shims/perltidy
-
-設定ファイルに下記を追記 (例:
+有効にするには設定ファイルに下記を追記 (例:
 
     "perltidy_cmd": ["/Users/USERNAME/.plenv/shims/perltidy"],
 

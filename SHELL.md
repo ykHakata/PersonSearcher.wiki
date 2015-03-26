@@ -46,3 +46,6 @@
 
     # 汎用的な実行ファイルを置く場所
     export PATH="$HOME/bin:$PATH"
+
+    # git のテキスト補完を有効
+    source ~/.git-completion.bash

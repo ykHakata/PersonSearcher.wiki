@@ -74,7 +74,7 @@ cpanm をインストール
 
 ## モジュール追加
 
-Carton インストール cpan モジュールを管理
+Carton (cpan モジュールを管理)
 
     cpanm Carton
 
@@ -86,3 +86,24 @@ Carton インストール cpan モジュールを管理
 
     carton -v
     carton v1.0.12
+
+Perl::Tidy (ソースコードの整形)
+
+    cpanm Perl::Tidy
+
+参考
+
+    https://metacpan.org/pod/Perl::Tidy
+
+確認
+
+    perltidy -v
+    This is perltidy, v20140711
+
+    Copyright 2000-2014, Steve Hancock
+
+    Perltidy is free software and may be copied under the terms of the GNU
+    General Public License, which is included in the distribution files.
+
+    Complete documentation for perltidy can be found using 'man perltidy'
+    or on the internet at http://perltidy.sourceforge.net.

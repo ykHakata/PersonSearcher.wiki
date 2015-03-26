@@ -8,6 +8,13 @@ App Store
 
     つねに最新の状態のアップデートしておく
 
+    Xcode インストール
+
+    SourceTree インストール
+
+    ターミナルで Command Line Tools for Xcode インストール
+    xcode-select --install
+
 ## Finder
 
 基本設定
