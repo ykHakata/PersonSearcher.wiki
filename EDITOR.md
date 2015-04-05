@@ -238,6 +238,8 @@ PerlTidyを実行するには行を選択して
         "color_scheme": "Packages/Monokai Extended/Monokai Extended.tmTheme",
         "draw_white_space": "all",
         "ensure_newline_at_eof_on_save": true,
+        "font_face": "Ricty Diminished Regular",
+        "font_size": 16,
         "highlight_line": true,
         "highlight_modified_tabs": true,
         "ignored_packages":
